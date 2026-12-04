@@ -78,6 +78,12 @@ API_URL=http://localhost:8093 python3 pipeline.py
 | `chart_resolution_distribution.png` | Time to resolve by category |
 | `chart_busiest_categories.png` | Incidents per category |
 
+## Resetting Environment
+```bash
+docker compose -f week-2/docker-compose.yml down -v
+rm -rf capstone/data-science/.venv capstone/data-science/output
+```
+
 ## Notes
 - The `GET /incidents` route in `week-2/app/app.py` now supports `limit`
   (default 100, max 5000) and `offset`, and returns `category` and
