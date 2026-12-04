@@ -23,6 +23,10 @@ All data is synthetic. It contains no real customer names or personal data.
 ## 1. Start the stack
 From the repo root:
 
+NOTE:
+On Podman hosts (RHEL-family), run 'systemctl --user enable --now podman.socket' before the first docker compose command.
+
+
 ```bash
 docker compose -f week-2/docker-compose.yml up -d --build
 docker compose -f week-2/docker-compose.yml ps
