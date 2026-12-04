@@ -6,7 +6,7 @@ and supports the staffing report in `report.md`.
 
 All data is synthetic. It contains no real customer names or personal data.
 
-## Execuitve/Customer Presentation Slideshow
+## Executive/Customer Presentation Slideshow
 https://docs.google.com/presentation/d/1XlrIkqvvG8Ljbl8WSZRtFOZEAi9LdxLiSedslCgpxA4/edit?usp=sharing
 
 ## Files
