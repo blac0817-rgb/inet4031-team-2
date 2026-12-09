@@ -82,9 +82,15 @@ API_URL=http://localhost:8093 python3 pipeline.py
 | `chart_busiest_categories.png` | Incidents per category |
 
 ## Resetting Environment
+Eliminate containers and output::
 ```bash
 docker compose -f week-2/docker-compose.yml down -v
 rm -rf capstone/data-science/.venv capstone/data-science/output
+```
+Conversely, to remove the entire local repository:
+```bash
+cd ~
+rm -rf inet4031-team-2/
 ```
 
 ## Notes
