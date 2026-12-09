@@ -24,14 +24,13 @@ Owned by: Scrum Master
 
 
 ## Team contributions
-| Role | Name | Primary contribution |
+| Role | Name | Primary Contribution |
 |---|---|---|
-| Scrum Master | [name] | [what they did] |
-| System Admin | [name] | [what they did] |
-| Developer (data) | [name] | [what they did] |
-| Developer (analysis) | [name] | [what they did] |
-| QA | [name] | [what they did] |
-
+| Scrum Master | | |
+| System Admin | | |
+| QA | | |
+| Developer 1 | | |
+| Developer 2+ | | |
 
 
 
