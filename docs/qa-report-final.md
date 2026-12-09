@@ -58,6 +58,7 @@ null_category = 0; closed_missing_resolved = 0; date_span_days >= 90.
 
 ### 4. Statistical check 
 **Test:** cat output/stats_summary.txt
+
 **Expected:** a number (slope and p-value) and a sentence that also says what the number does not show.
 
 **Actual Result:** [ ]
