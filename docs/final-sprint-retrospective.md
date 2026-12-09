@@ -20,10 +20,10 @@ Use this section to note which team members led which parts of the work:
 
 | Role | Name | Primary Contribution |
 |---|---|---|
-| Scrum Master | Diego | <fill in> |
-| System Admin | Ty | <fill in> |
-| QA | Marcos | <fill in> |
-| Developers | Jakob, Sumaya, Randeep, Tyler | <fill in> |
+| Scrum Master | Ty | <fill in> |
+| System Admin | Jakob | <fill in> |
+| QA | Sumaya | <fill in> |
+| Developers | Randeep, Tyler,  | <fill in> |
 
 ## Sprint Goals
 
