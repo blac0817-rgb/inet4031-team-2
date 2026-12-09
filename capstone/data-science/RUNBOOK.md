@@ -68,45 +68,47 @@ The script reports the number of rows before generation, the number of rows dele
 The generator can be run again if needed. It replaces its own previously generated records rather than continually adding duplicates. Because timestamps are generated relative to the current time, analysis results may change slightly between runs.
 
 
-## 3. Start the Project Environment
+## 5. Set Up Python and Run the Analysis
 
-The project uses Docker Compose to start the PostgreSQL database, Flask API, and Nginx web server.
+After generating the synthetic incident data, set up the Python environment and run the analysis pipeline.
 
-Run these commands from the root directory of the cloned repository on the Linux lab VM:
-
-```bash
-docker compose -f week-2/docker-compose.yml up -d --build
-```
-
-Check that the services started successfully:
+Navigate to the data science project directory:
 
 ```bash
-docker compose -f week-2/docker-compose.yml ps
+cd capstone/data-science
 ```
 
-The services should appear as running. The Nginx service makes the Flask API available through port 8092 by default.
-
-Test the API with:
+Create a Python virtual environment:
 
 ```bash
-curl -s "http://localhost:8092/incidents?limit=1"
+python3 -m venv .venv
 ```
 
-A successful response should return incident data in JSON format.
-
-## 4. Generate Synthetic Incident Data
-
-Generate 10,500 synthetic incident records and load them into the database by running this command from the repository root:
+Activate the virtual environment:
 
 ```bash
-docker compose -f week-2/docker-compose.yml exec -T flask \
-  python3 - --rows 10500 < capstone/data-science/generate.py
+source .venv/bin/activate
 ```
 
-The script reports the number of rows before generation, the number of rows deleted from previous runs, and the number of rows afterward.
+Install the required Python packages:
 
-The generator can be run again if needed. It replaces its own previously generated records rather than continually adding duplicates. Because timestamps are generated relative to the current time, analysis results may change slightly between runs.
+```bash
+pip install -r requirements.txt
+```
 
+Run the analysis pipeline:
+
+```bash
+python3 pipeline.py
+```
+
+After the pipeline finishes, deactivate the virtual environment:
+
+```bash
+deactivate
+```
+
+The pipeline retrieves incident data from the Flask API, processes it using pandas, and generates the project's CSV reports, statistical results, and charts in the `output/` directory.
 ## 6. Verify the Analysis Results
 
 After running `python3 pipeline.py`, check that the `output/` directory contains the expected files.
