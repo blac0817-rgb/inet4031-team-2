@@ -1,0 +1,10 @@
+check,metric,value
+trend,weeks_used,13
+trend,slope_incidents_per_week,13.74
+trend,slope_pct_of_mean_week,1.77
+trend,p_value,5.32e-06
+trend,r_squared,0.859
+network_vs_printers,network_median_hours,8.21
+network_vs_printers,printers_median_hours,1.97
+network_vs_printers,mann_whitney_U,2022945.0
+network_vs_printers,p_value,1.02e-246
