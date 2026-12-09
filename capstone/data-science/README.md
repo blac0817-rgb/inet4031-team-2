@@ -83,7 +83,7 @@ API_URL=http://localhost:8093 python3 pipeline.py
 
 ## Resetting Environment
 ```bash
-docker compose -f week-2/docker-compose.yml down -v
+docker compose -f week-2/docker-compose.yml
 rm -rf capstone/data-science/.venv capstone/data-science/output
 ```
 
